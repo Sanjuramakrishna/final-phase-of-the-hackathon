@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Pre-Production Studio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- NAV -->
+  <header class="bg-white/60 backdrop-blur sticky top-0 z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-lg" style="background:linear-gradient(135deg,#6d28d9,#0ea5e9)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-white"><path d="M3 12h18M12 3v18" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="text-sm font-semibold">AI Pre-Production Studio</div>
+          <div class="text-xs text-gray-500">Design • Transcribe • Storyboard</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-indigo-600">Features</a>
+        <a href="#templates" class="hover:text-indigo-600">Templates</a>
+        <a href="#screens" class="hover:text-indigo-600">Screens</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a class="hidden md:inline-block px-4 py-2 bg-white border rounded text-sm">Sign in</a>
+        <a href="#demo" class="px-4 py-2 bg-gradient-to-r from-indigo-600 to-cyan-500 text-white rounded shadow">View demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">A single place to plan, transcribe, and storyboard your film or podcast.</h1>
+      <p class="mt-4 text-lg text-gray-600">AI-powered tools built for creators — auto-transcribe interviews, get smart script suggestions, and build visual storyboards with drag-and-drop. Designed to replace scattered docs, drives, and timelines.</p>
+
+      <div class="mt-6 flex gap-3">
+        <a href="#demo" class="px-5 py-3 rounded-md bg-gradient-to-r from-indigo-600 to-cyan-500 text-white font-semibold shadow">See live demo</a>
+        <a href="#templates" class="px-5 py-3 rounded-md border bg-white text-gray-800">Browse templates</a>
+      </div>
+
+      <ul class="mt-6 grid grid-cols-2 gap-3 text-sm text-gray-600">
+        <li class="flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-indigo-500"></span> Auto-timestamped transcripts</li>
+        <li class="flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-indigo-500"></span> Smart script suggestions</li>
+        <li class="flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-indigo-500"></span> Collaborative comments & tasks</li>
+        <li class="flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-indigo-500"></span> Genre templates</li>
+      </ul>
+
+      <div class="mt-8 text-xs text-gray-500">Built for indie filmmakers, podcasters, and writers. No credit card required to view the demo.</div>
+    </div>
+
+    <div class="space-y-4">
+      <div class="mock-screen p-4">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <div class="text-sm font-medium">Project: <span class="font-semibold">The Long Take</span></div>
+            <div class="text-xs text-gray-500">Short film • Draft 1</div>
+          </div>
+          <div class="text-xs text-gray-500">Autosaved</div>
+        </div>
+        <div class="h-56 bg-[url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?w=1200&q=80&auto=format&fit=crop')] bg-cover bg-center rounded-md"></div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="mock-screen p-3 text-sm">
+          <div class="font-medium">Transcript (excerpt)</div>
+          <div class="mt-2 text-xs text-gray-600">00:00:12 — Interviewer: Tell me about the opening shot...</div>
+        </div>
+        <div class="mock-screen p-3 text-sm">
+          <div class="font-medium">Storyboard strip</div>
+          <div class="mt-2 text-xs text-gray-600">Drag to reorder scenes • Add notes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="bg-white py-12">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div class="col-span-2">
+        <h2 class="text-2xl font-bold">Core features</h2>
+        <p class="mt-2 text-gray-600">Everything you need to move from research to production — in one elegant workspace.</p>
+
+        <div class="mt-6 grid md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-lg border mock-screen">
+            <h3 class="font-semibold">Research Library</h3>
+            <p class="mt-2 text-sm text-gray-600">Save articles, video links, notes, and tag them to scenes or characters. Powerful search across projects.</p>
+          </div>
+
+          <div class="p-5 rounded-lg border mock-screen">
+            <h3 class="font-semibold">Transcription</h3>
+            <p class="mt-2 text-sm text-gray-600">Upload audio/video, get accurate, timestamped transcripts and speaker labels. Export SRT, VTT, or plain text.</p>
+          </div>
+
+          <div class="p-5 rounded-lg border mock-screen">
+            <h3 class="font-semibold">Smart Script Editor</h3>
+            <p class="mt-2 text-sm text-gray-600">AI suggestions for dialogue, pacing, and character consistency. Scene-level notes and version history.</p>
+          </div>
+
+          <div class="p-5 rounded-lg border mock-screen">
+            <h3 class="font-semibold">Visual Storyboard</h3>
+            <p class="mt-2 text-sm text-gray-600">Create visual strips, reorder shots, attach camera notes and shot lists. Drag-and-drop timeline view.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="p-5 border rounded-lg mock-screen">
+        <h4 class="font-semibold">Collaboration</h4>
+        <p class="mt-2 text-sm text-gray-600">Comment threads, assign tasks, track changes in real time. Integrates with Slack and email notifications.</p>
+
+        <div class="mt-4">
+          <div class="text-xs text-gray-500">Sample workflow</div>
+          <ol class="text-sm mt-2 space-y-1 text-gray-700">
+            <li>1. Upload interviews & auto-transcribe</li>
+            <li>2. Tag key moments to scenes</li>
+            <li>3. Generate script suggestions</li>
+            <li>4. Build storyboard and assign shot tasks</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- TEMPLATES -->
+  <section id="templates" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">Genre templates</h2>
+    <p class="text-gray-600 mt-2">Kickstart projects with focused templates tuned to common production types.</p>
+
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <div class="p-5 rounded-lg mock-screen">
+        <h3 class="font-semibold">Documentary</h3>
+        <p class="text-sm text-gray-600 mt-2">Interview-first workflow, subject timelines, archival asset manager.</p>
+      </div>
+      <div class="p-5 rounded-lg mock-screen">
+        <h3 class="font-semibold">Short Film</h3>
+        <p class="text-sm text-gray-600 mt-2">Scene-by-scene breakdowns, shot lists, and festival checklist.</p>
+      </div>
+      <div class="p-5 rounded-lg mock-screen">
+        <h3 class="font-semibold">Podcast Series</h3>
+        <p class="text-sm text-gray-600 mt-2">Episode planning, segment markers, sponsor/timestamp templates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN MOCKUPS -->
+  <section id="screens" class="bg-white py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold">Screens</h2>
+      <p class="text-gray-600 mt-2">A peek at the actual product UI (mockups).</p>
+
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="rounded-lg overflow-hidden mock-screen">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1400&q=80&auto=format&fit=crop" alt="mock" class="w-full h-56 object-cover" />
+          <div class="p-4">
+            <div class="font-medium">Transcript Viewer</div>
+            <div class="text-xs text-gray-500 mt-1">Search across speakers • Jump to video</div>
+          </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden mock-screen">
+          <img src="https://images.unsplash.com/photo-1520975698517-2ea1a6b6b6d3?w=1400&q=80&auto=format&fit=crop" alt="mock" class="w-full h-56 object-cover" />
+          <div class="p-4">
+            <div class="font-medium">Script Editor</div>
+            <div class="text-xs text-gray-500 mt-1">AI suggestions in the right-hand rail</div>
+          </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden mock-screen">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=1400&q=80&auto=format&fit=crop" alt="mock" class="w-full h-56 object-cover" />
+          <div class="p-4">
+            <div class="font-medium">Storyboard Timeline</div>
+            <div class="text-xs text-gray-500 mt-1">Reorder panels, add camera notes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO INTERACTIVE SECTION -->
+  <section id="demo" class="max-w-4xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">Interactive demo (play with UI)</h2>
+    <p class="text-gray-600 mt-2">This small demo lets you add storyboard panels and reorder them.</p>
+
+    <div class="mt-6">
+      <div class="flex gap-3 mb-4">
+        <input id="panelTitle" placeholder="New panel title" class="flex-1 rounded border px-3 py-2" />
+        <button id="addPanel" class="px-4 py-2 rounded bg-indigo-600 text-white">Add panel</button>
+      </div>
+
+      <div id="board" class="grid grid-cols-3 gap-4">
+        <!-- panels inserted here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="bg-white border-t py-8">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-6">
+      <div>
+        <h3 class="text-lg font-semibold">Get in touch</h3>
+        <p class="text-sm text-gray-600 mt-2">Interested in a prototype or custom integration? Drop us a note and we'll reply within 2 business days.</p>
+        <form class="mt-4 space-y-3 max-w-md">
+          <input placeholder="Name" class="w-full border rounded px-3 py-2" />
+          <input placeholder="Email" class="w-full border rounded px-3 py-2" />
+          <textarea placeholder="Message" class="w-full border rounded px-3 py-2"></textarea>
+          <div><button type="button" class="px-4 py-2 bg-indigo-600 text-white rounded">Send</button></div>
+        </form>
+      </div>
+      <div class="text-sm text-gray-600">
+        <h4 class="font-semibold">Product quicklinks</h4>
+        <ul class="mt-3 space-y-1">
+          <li>• Export: SRT, VTT, PDF</li>
+          <li>• Integrations: Slack, Google Drive</li>
+          <li>• Webhooks for transcription status</li>
+        </ul>
+
+        <div class="mt-6 text-xs text-gray-500">© 2025 AI Pre-Production Studio. This is a demo marketing site to portray the product concept.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
